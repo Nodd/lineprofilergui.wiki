@@ -5,7 +5,7 @@
 * Prepare local git repo
 
   ```bash
-  git restore . && git switch master && git pull upstream master
+  git restore . && git switch master && git pull origin master
   git clean -xfdi
   ```
 
